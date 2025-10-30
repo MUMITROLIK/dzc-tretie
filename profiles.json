@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "full_name": "Volodymyr Herasymov",
+    "email": "volodymyr@example.com",
+    "registered_utc": "2025-10-30T00:38:09.8215291+00:00",
+    "phone": "\u002B358404458772"
+  },
+  {
+    "id": 2,
+    "full_name": "Anna Petrova",
+    "email": "anna@example.com",
+    "registered_utc": "2025-10-28T00:38:09.8215854+00:00",
+    "phone": "\u002B380937777777"
+  },
+  {
+    "id": 3,
+    "full_name": "Dmytro Ivanov",
+    "email": "dmytro@example.com",
+    "registered_utc": "2025-10-20T00:38:09.8218578+00:00",
+    "phone": "N/A"
+  }
+]
